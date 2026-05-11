@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- Simple cow silhouette -->
+    <path android:fillColor="#FFFFFFFF"
+        android:pathData="M30,54c0,-9 8,-16 18,-16h12c10,0 18,7 18,16v8c0,9 -8,16 -18,16h-12c-10,0 -18,-7 -18,-16z"/>
+    <path android:fillColor="#FFB23A48"
+        android:pathData="M44,52a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0z"/>
+    <path android:fillColor="#FFB23A48"
+        android:pathData="M58,52a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0z"/>
+    <path android:fillColor="#FFF6C453"
+        android:pathData="M30,46l-6,-10l10,4z"/>
+    <path android:fillColor="#FFF6C453"
+        android:pathData="M78,46l6,-10l-10,4z"/>
+</vector>

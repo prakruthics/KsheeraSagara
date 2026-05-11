@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "945655318910",
+    "project_id": "ksheerasagara-fb5c1",
+    "storage_bucket": "ksheerasagara-fb5c1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:945655318910:android:55b70ec6d23acb893e8b2f",
+        "android_client_info": {
+          "package_name": "com.ksheerasagara.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBxUB42pRfour1Z1XKSdmdgxszoPrjtbnc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
